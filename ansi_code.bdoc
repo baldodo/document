@@ -1,0 +1,39 @@
+= ansi_code
+
+== NAME
+ansi_code - (cheatsheet) .
+
+== SYNOPSIS
+echo -e '\\e[((code))m'
+
+== DESCRIPTION
+
+Color codes for ANSI compatible terminals (xterm, gnome-terminal ...).
+
+<table>
+(|code|meaning|)
+(|0|reset|)
+(|1|bold|)
+(|2|dim|)
+(|3|italic|)
+(|4|underline|)
+(|5|blink|)
+(|6|blink|)
+(|7|reverse|)
+(|30-37|fore 8-color|)
+(|90-97|fore 8-color bright|)
+(|38;5;((0-255))|fore 256-color|)
+(|38;2;((0-255));((0-255));((0-255))|fore 24bit color|)
+(|40-47|back 8-color|)
+(|100-107|back 8-color bright|)
+(|48;5;((0-255))|back 256-color|)
+(|48;2;((0-255));((0-255));((0-255))|back 24bit color|)
+</table>
+
+((256 colors))
+
+0-7: r=1, g=2, b=4 => total=(r+g+b)
+8-15: same as 0-7, total=(r+g+b) brighter
+16-231: r,g,b values 6 levels (0-5) for each, blue is lowest, red is highest (color=16+b+6*g+36*r)
+232-255: 24 shades of grey
+

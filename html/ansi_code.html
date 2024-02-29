@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<title>ansi_code</title>
+</head>
+<body>
+<h1>ansi_code</h1>
+<br/>
+<h2>NAME</h2>
+<p>
+ansi_code - (cheatsheet) .
+</p>
+<br/>
+<h2>SYNOPSIS</h2>
+<p>
+echo -e '\\e[<u>code</u>m'
+</p>
+<br/>
+<h2>DESCRIPTION</h2>
+<br/>
+<p>
+Color codes for ANSI compatible terminals (xterm, gnome-terminal ...).
+</p>
+<br/>
+<table>
+<tr><th>code</th><th>meaning</th></tr>
+<tr><td>0</td><td>reset</td></tr>
+<tr><td>1</td><td>bold</td></tr>
+<tr><td>2</td><td>dim</td></tr>
+<tr><td>3</td><td>italic</td></tr>
+<tr><td>4</td><td>underline</td></tr>
+<tr><td>5</td><td>blink</td></tr>
+<tr><td>6</td><td>blink</td></tr>
+<tr><td>7</td><td>reverse</td></tr>
+<tr><td>30-37</td><td>fore 8-color</td></tr>
+<tr><td>90-97</td><td>fore 8-color bright</td></tr>
+<tr><td>38;5;<u>0-255</u></td><td>fore 256-color</td></tr>
+<tr><td>38;2;<u>0-255</u>;<u>0-255</u>;<u>0-255</u></td><td>fore 24bit color</td></tr>
+<tr><td>40-47</td><td>back 8-color</td></tr>
+<tr><td>100-107</td><td>back 8-color bright</td></tr>
+<tr><td>48;5;<u>0-255</u></td><td>back 256-color</td></tr>
+<tr><td>48;2;<u>0-255</u>;<u>0-255</u>;<u>0-255</u></td><td>back 24bit color</td></tr>
+<p>
+</table>
+</p>
+<br/>
+<p>
+<u>256 colors</u>
+</p>
+<br/>
+<p>
+0-7: r=1, g=2, b=4 => total=(r+g+b)
+</p>
+<p>
+8-15: same as 0-7, total=(r+g+b) brighter
+</p>
+<p>
+16-231: r,g,b values 6 levels (0-5) for each, blue is lowest, red is highest (color=16+b+6*g+36*r)
+</p>
+<p>
+232-255: 24 shades of grey
+</p>
+<br/>
+</body></html>
